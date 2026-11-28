@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Copy Desk">
+<meta name="theme-color" content="#0b0d12">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="app.css">
+<title>Copy Desk</title>
+</head>
+<body>
+<header><h1>Copy Desk</h1><span id="mode" class="pill">…</span></header>
+<main>
+  <section class="card"><h2>Balance</h2><div id="balance" class="big">—</div><canvas id="equity" width="640" height="160"></canvas></section>
+  <section class="card"><h2>Positions</h2><ul id="positions"><li class="muted">none</li></ul></section>
+  <section class="card"><h2>Activity</h2><ul id="activity"><li class="muted">none</li></ul></section>
+  <section class="card"><h2>Whales</h2><ul id="whales"></ul></section>
+  <section class="card"><h2>Live</h2><img id="screen" alt="live screen (STEP 9)" class="muted"></section>
+  <footer id="foot" class="muted">connecting…</footer>
+</main>
+<script src="chart.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
